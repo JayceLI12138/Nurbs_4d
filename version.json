@@ -4,6 +4,13 @@
   "changelog": "1. 全新真透视校正 GPU 工业视口（零穿透、60FPS 流畅旋转）\n2. 专业级 STEP(AP214/AP242/AP203)、AutoCAD DWG/DXF、STL/OBJ/GLB/IGES 多参数导出\n3. 放样/扫掠交互式编辑定义（实时 CV 拖拽改型、增删重排截面）\n4. 阵列特征与带孔平面纯四边重构全面升级",
   "download_page": "https://github.com/JayceLi12138/Nurbs_4d/releases",
   "mirror_prefix": "",
+  "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-20",
+      "notes": "1. 全新真透视校正 GPU 工业视口（零穿透、60FPS 流畅旋转）\n2. 专业级 STEP(AP214/AP242/AP203)、AutoCAD DWG/DXF、STL/OBJ/GLB/IGES 多参数导出\n3. 放样/扫掠交互式编辑定义（实时 CV 拖拽改型、增删重排截面）\n4. 阵列特征与带孔平面纯四边重构全面升级"
+    }
+  ],
   "files": {
     "2027.0": "https://github.com/JayceLi12138/Nurbs_4d/releases/download/v1.0.0/Nurbs_4D_2027.0.xdl64",
     "2026.0": "https://github.com/JayceLi12138/Nurbs_4d/releases/download/v1.0.0/Nurbs_4D_2026.0.xdl64",
