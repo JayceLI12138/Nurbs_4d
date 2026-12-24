@@ -1,19 +1,39 @@
 {
-  "version": "1.0.0",
-  "date": "2026-12-20",
-  "changelog": "1. 全新真透视校正 GPU 工业视口（零穿透、60FPS 流畅旋转）\n2. 专业级 STEP(AP214/AP242/AP203)、AutoCAD DWG/DXF、STL/OBJ/GLB/IGES 多参数导出\n3. 放样/扫掠交互式编辑定义（实时 CV 拖拽改型、增删重排截面）\n4. 阵列特征与带孔平面纯四边重构全面升级",
-  "download_page": "https://github.com/JayceLi12138/Nurbs_4d/releases",
-  "mirror_prefix": "",
-  "history": [
-    {
-      "version": "1.0.0",
-      "date": "2026-12-20",
-      "notes": "1. 全新真透视校正 GPU 工业视口（零穿透、60FPS 流畅旋转）\n2. 专业级 STEP(AP214/AP242/AP203)、AutoCAD DWG/DXF、STL/OBJ/GLB/IGES 多参数导出\n3. 放样/扫掠交互式编辑定义（实时 CV 拖拽改型、增删重排截面）\n4. 阵列特征与带孔平面纯四边重构全面升级"
-    }
-  ],
-  "files": {
-    "2027.0": "https://github.com/JayceLi12138/Nurbs_4d/releases/download/v1.0.0/Nurbs_4D_2027.0.xdl64",
-    "2026.0": "https://github.com/JayceLi12138/Nurbs_4d/releases/download/v1.0.0/Nurbs_4D_2026.0.xdl64",
-    "2025.0": "https://github.com/JayceLi12138/Nurbs_4d/releases/download/v1.0.0/Nurbs_4D_2025.0.xdl64"
-  }
+    "version":  "1.0.2-R2",
+    "date":  "2026-12-24",
+    "changelog":  "【1.00R2 重点升级】\n1. 全面重构结构加强筋 (Rib) 引擎：自动识别抽壳内腔并向内壁与底面精密延伸贴合，杜绝浮空与穿模，新增单筋X/单筋Z/十字筋/三向星形筋、一键翻转方向、0°~10°脱模拔模斜度与贴面外凸筋模式\n2. 新增全局命令快搜面板 (Ctrl+K / Ctrl+F / 顶部「找命令」按钮)：支持中文、英文与拼音首字母快速检索全部 130+ 命令并标注所属工作台；「实体」工作台一级外露旋转、抽壳、加强筋，悬停折叠按钮自动显示子工具清单\n3. 新增 Rhino 风格 9 大预置真解析 NURBS 原始几何体（立方体/圆柱/球体/圆锥/圆环/空心圆管/截锥圆台/椭球/正四棱锥），支持 3D 手柄实时拖参与一键切换\n4. 全系列 Cinema 4D R25.0–2027.0 共 18 个版本同步升级",
+    "download_page":  "https://github.com/JayceLi12138/Nurbs_4d/releases",
+    "mirror_prefix":  "",
+    "history":  [
+                    {
+                        "version":  "1.0.2-R2",
+                        "date":  "2026-12-24",
+                        "notes":  "【1.00R2 重点升级】\n1. 全面重构结构加强筋 (Rib) 引擎：自动识别抽壳内腔并向内壁与底面精密延伸贴合，杜绝浮空与穿模，新增单筋X/单筋Z/十字筋/三向星形筋、一键翻转方向、0°~10°脱模拔模斜度与贴面外凸筋模式\n2. 新增全局命令快搜面板 (Ctrl+K / Ctrl+F / 顶部「找命令」按钮)：支持中文、英文与拼音首字母快速检索全部 130+ 命令并标注所属工作台；「实体」工作台一级外露旋转、抽壳、加强筋，悬停折叠按钮自动显示子工具清单\n3. 新增 Rhino 风格 9 大预置真解析 NURBS 原始几何体（立方体/圆柱/球体/圆锥/圆环/空心圆管/截锥圆台/椭球/正四棱锥），支持 3D 手柄实时拖参与一键切换\n4. 全系列 Cinema 4D R25.0–2027.0 共 18 个版本同步升级"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "date":  "2026-12-20",
+                        "notes":  "1. 全新真透视校正 GPU 工业视口（零穿透、60FPS 流畅旋转）\n2. 专业级 STEP(AP214/AP242/AP203)、AutoCAD DWG/DXF、STL/OBJ/GLB/IGES 多参数导出\n3. 放样/扫掠交互式编辑定义（实时 CV 拖拽改型、增删重排截面）\n4. 阵列特征与带孔平面纯四边重构全面升级"
+                    }
+                ],
+    "files":  {
+                  "2023.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2023.0.xdl64",
+                  "2023.2":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2023.2.xdl64",
+                  "2024.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2024.0.xdl64",
+                  "2024.4":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2024.4.xdl64",
+                  "2024.5":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2024.5.xdl64",
+                  "2025.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2025.0.xdl64",
+                  "2025.1":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2025.1.xdl64",
+                  "2025.2":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2025.2.xdl64",
+                  "2025.3":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2025.3.xdl64",
+                  "2026.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2026.0.xdl64",
+                  "2026.1":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2026.1.xdl64",
+                  "2026.2":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2026.2.xdl64",
+                  "2026.3":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2026.3.xdl64",
+                  "2027.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_2027.0.xdl64",
+                  "R25.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_R25.0.xdl64",
+                  "R25.1":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_R25.1.xdl64",
+                  "S26.0":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_S26.0.xdl64",
+                  "S26.1":  "https://github.com/JayceLI12138/Nurbs_4d/releases/download/v1.0.2-R2/Nurbs_4D_S26.1.xdl64"
+              }
 }
